@@ -1,0 +1,30 @@
+#config_version=6
+
+coils:
+#Trough:
+  c_trough:
+    number:
+
+#Autoplunger
+  c_autoplunger:
+    number:
+
+#Flippers
+  c_l_flipper_main:
+    number:
+  c_l_flipper_hold:
+    number:
+    allow_enable: true
+  c_r_flipper_main:
+    number:
+  c_r_flipper_hold:
+    number:
+    allow_enable: true
+
+#Slings
+  c_l_sling:
+    number:
+  c_r_sling:
+    number:
+
+

@@ -1,0 +1,26 @@
+#config_version=6
+
+mode:
+  start_events: mode_attract_ended
+  stop_events: song_select_microwave_selected, song_select_mfdoom_selected
+  code: mpf.modes.carousel.code.carousel.Carousel
+  use_wait_queue: true
+  
+mode_settings:
+  selectable_items: microwave, mfdoom
+  select_item_events: flipper_cancel
+  next_item_events: s_r_flipper_inactive
+  last_item_events: s_l_flipper_inactive
+
+#show_player:
+#  mode_song_select_started:
+
+widget_player:
+  item_highlighted{item=='microwave'}: micowave_choice
+  item_highlighted{item!='microwave'}:
+    micowave_choice:
+      action: remove
+  item_highlighted{item=='mfdoom'}: mfdoom_choice
+  item_highlighted{item!='mfdoom'}:
+    mfdoom_choice:
+      action: remove

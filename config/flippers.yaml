@@ -1,0 +1,13 @@
+#config_version=6
+
+flippers:
+  l_flipper:
+    main_coil: c_l_flipper_main
+    hold_coil: c_l_flipper_hold
+    activation_switch: s_l_flipper
+    enable_events: machine_reset_phase_3
+  r_flipper:
+    main_coil: c_r_flipper_main
+    hold_coil: c_r_flipper_hold
+    activation_switch: s_r_flipper
+    enable_events: machine_reset_phase_3

@@ -1,0 +1,27 @@
+#config_version=6
+
+switches:
+#Trough
+  trough_1:
+    number:
+    type: 'NC'
+  trough_2:
+    number:
+    type: 'NC'
+  trough_3:
+    number:
+    type: 'NC'
+  trough_4:
+    number:
+    type: 'NC'
+#Orbits
+  upper_orbit_left:
+    number:
+    type: 'NC'
+  upper_orbit_middle:
+    number:
+    type: 'NC'
+  upper_orbit_right:
+    number:
+    type: 'NC'
+  

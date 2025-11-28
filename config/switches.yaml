@@ -1,0 +1,65 @@
+#config_version=6
+
+switches:
+#Cabinet
+  s_start:
+    number:
+    tags: start, add_player
+  s_service_esc:
+    number:
+    tags: service_esc
+  s_service_enter:
+    number:
+    tags: service_enter
+  s_service_up:
+    number:
+    tags: service_up
+  s_service_down:
+    number:
+    tags: service_down
+  s_launch_button:
+    number:
+    tags: launch_button
+
+#Auto-plunger/shooter lane
+  s_shooter_lane:
+    number:
+
+#Flippers
+  s_l_flipper:
+    number:
+    tags: left_flipper
+  s_r_flipper:
+    number:
+    tags: right_flipper
+
+#Standups
+  s_standup_1:
+    number:
+  s_standup_2:
+    number:
+  s_standup_3:
+    number:
+  s_standup_4:
+    number:
+  s_l_ramp_standup_1:
+    number:
+  s_l_ramp_standup_2:
+    number:
+
+#Inlane/Outlane
+  s_l_outlane:
+    number:
+  s_l_inlane:
+    number:
+  s_r_inlane:
+    number:
+  s_r_outlane:
+    number:
+
+#Slings
+  s_l_sling:
+    number:
+  s_r_sling:
+    number:
+    

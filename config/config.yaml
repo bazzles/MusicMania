@@ -1,0 +1,22 @@
+#config_version=6
+
+hardware:
+  platform: opp
+  driverboard: gen2
+
+opp:
+  ports: /dev/ttyACM0, /dev/ttyACM1
+
+config:
+  - coils.yaml
+  - switches.yaml
+  - autofire.yaml
+  - lights.yaml
+  - flippers.yaml
+  - playfields.yaml
+  - settings.yaml
+  - balldevices.yaml
+  
+modes:
+  - attract
+  - base

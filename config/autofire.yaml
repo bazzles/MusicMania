@@ -1,0 +1,27 @@
+#config_version=6
+
+#switches:
+#  s_launch_button:
+#    number:
+#    tags: launch_button
+#  s_l_sling:
+#    number:
+#  s_r_sling:
+#    number:
+#coils:
+#  c_autoplunger:
+#    number:
+#  c_l_sling:
+#    number:
+#  c_r_sling:
+#    number:
+
+
+autofire_coils:
+    l_sling:
+      coil: c_l_sling
+      switch: s_l_sling
+    r_sling:
+      coil: c_r_sling
+      switch: s_r_sling
+      
